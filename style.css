@@ -1,0 +1,139 @@
+@import url('https://fonts.cdnfonts.com/css/minecraftia');
+/* fonts  */
+/* Chapter 1: Main Website Style */
+
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 20px;
+    background-color: #477a35;
+    color: white;
+    font-family: Arial, sans-serif;
+}
+
+/* Chapter 2: Header */
+
+header {
+    background-color: #315b27;
+    text-align: center;
+    padding: 25px;
+    border: 4px solid #253f20;
+    border-radius: 10px;
+}
+
+h1 {
+    font-family: 'Minecraftia', sans-serif;
+    font-size: 30px;
+    margin-bottom: 10px;
+    color: #a5e66e;
+}
+
+header p {
+    font-size: 18px;
+}
+
+/* Chapter 3: Quiz Layout */
+
+.quiz-container {
+    max-width: 750px;
+    margin: 30px auto;
+}
+
+.question {
+    background-color: #654321;
+    border: 3px solid #422c18;
+    border-radius: 8px;
+    padding: 20px;
+    margin-bottom: 20px;
+}
+
+.question h2 {
+    font-size: 20px;
+    margin-top: 0;
+    color: #f3d49b;
+}
+
+/* Chapter 4: Answer Choices */
+
+.question label {
+    display: block;
+    background-color: #80613c;
+    padding: 12px;
+    margin: 10px 0;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+.question label:hover {
+    background-color: #9b784c;
+}
+
+input[type="radio"] {
+    margin-right: 10px;
+    cursor: pointer;
+}
+
+/* Chapter 5: Submit Button */
+
+button {
+    display: block;
+    width: 100%;
+    padding: 15px;
+    background-color: #70a83b;
+    color: white;
+    font-size: 20px;
+    font-weight: bold;
+    border: 3px solid #315b27;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+button:hover {
+    background-color: #8bc34a;
+}
+
+/* Chapter 6: Results */
+
+#results {
+    background-color: #315b27;
+    text-align: center;
+    font-size: 22px;
+    font-weight: bold;
+    margin-top: 20px;
+    padding: 20px;
+    border-radius: 8px;
+}
+
+/* Chapter 7: Footer */
+
+footer {
+    text-align: center;
+    padding: 15px;
+    color: #e0e0e0;
+}
+
+/* Chapter 8: Mobile Layout */
+
+@media (max-width: 600px) {
+    body {
+        padding: 10px;
+    }
+
+    h1 {
+        font-size: 28px;
+    }
+
+    .question {
+        padding: 15px;
+    }
+
+    .question h2 {
+        font-size: 18px;
+    }
+}
